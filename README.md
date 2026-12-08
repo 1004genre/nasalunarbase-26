@@ -4,6 +4,15 @@
 
 **See the demo of 30 seconds: https://spaceapps2026.researchedtechnologies.org/demo/lunimartian-atlas-demo.mp4**
 
+## How to Use LuniMartian Atlas
+
+1. Select a location on the Moon or Mars.
+2. Choose the conditions that matter most for your experiment.
+3. Set the importance of each condition from 0 to 10.
+4. You can also describe your experiment in the text box to help set the conditions.
+5. Review the matching Earth locations, environmental data, and suggested testing dates.
+6. Compare the results and check access requirements before planning a field test.
+
 LuniMartian Atlas finds places on Earth for tests of Moon and Mars work.
 A scientist selects a candidate lunar landing region or a Mars site, and sets how much each condition counts, from 0 to 10.
 The scientist can also type or paste an experiment brief. Two AI models on our own server change the words into conditions. They never name a place or give a figure.
